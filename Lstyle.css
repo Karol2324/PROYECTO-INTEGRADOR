@@ -1,0 +1,530 @@
+/* login.css - Estilos específicos para la página de Login
+   Utiliza variables definidas en style.css: --primary-color, --accent-color, etc. */
+
+/* ======================================= */
+/* 1. CONTENEDOR PRINCIPAL Y RESPONSIVE */
+/* ======================================= */
+:root {
+    /* Colores Vibrantes / Neon */
+    --primary-color: #FF10F0;     /* Fucsia Eléctrico (Principal: Gato/Energía) */
+    --secondary-color: #00FFFF;   /* Cyan Eléctrico (Acento: Velocidad) */
+    --accent-color: #FFDD00;      /* Amarillo Neón (Resaltado/Brillo) */
+    
+    --text-color: #1a1a1a;        /* Texto Oscuro */
+    --background-color: #F8F8FF;  /* Fondo Blanco Suave (Base Limpia) */
+    --card-background: #fff;
+    --button-text: #1a1a1a;
+    
+    --shadow-light: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    transition: background-color 0.5s, color 0.5s;
+
+    background-image: url('./Images/FONDO\ PAGE.jpg'); /* Reemplaza 'fondo_principal.png' con el nombre de tu archivo */
+    background-size: cover;          /* Asegura que la imagen cubra toda la pantalla */
+    background-attachment: fixed;    /* Mantiene el fondo fijo al hacer scroll */
+    background-repeat: no-repeat;    /* Evita la repetición de la imagen */
+    
+    /* Si la imagen es muy clara/oscura, usa un color de fondo de fallback */
+    background-color: var(--background-color);
+}
+/* Header y Footer */
+header {
+    /* Mantiene el color de fondo vibrante */
+    background-color: var(--accent-color); 
+    padding: 10px 20px; /* Reduce el padding para que no sea tan alto */
+    /* ... (resto de estilos) ... */
+}
+
+nav {
+    display: flex;
+    /* Usamos 'space-between' para empujar los elementos a los extremos */
+    justify-content: space-between; 
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 70px; /* Fija una altura razonable para la barra de navegación */
+}
+
+/* 2. Controla el tamaño del logo */
+.logo img {
+    height: 60px; /* Asegura que la imagen del logo no sea demasiado grande */
+    display: block;
+}
+
+/* 3. Asegura que los elementos de acción estén en línea */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Espacio entre selector de idioma y botón de tema */
+}
+
+/* 4. Estilos de la lista de navegación */
+nav ul {
+    list-style: none;
+    display: flex;
+    /* Se usa margin-left: auto para que la lista se empuje a la derecha */
+    margin-left: auto; 
+    gap: 20px;
+    padding: 0;
+}
+
+/* 5. Asegura que la sección HERO no herede el fondo del header */
+#hero {
+    /* El color Fucsia es el primary-color */
+    background-color: var(--primary-color); 
+    padding: 100px 20px;
+    color: white; 
+    /* El resto de estilos se mantienen */
+}
+
+/* --- ESTILOS VISUALES (para arreglar el botón de tema) --- */
+
+#theme-toggle {
+    /* Refina los estilos del botón para que se vean bien en el header */
+    background: var(--card-background);
+    border: 2px solid var(--text-color);
+    color: var(--text-color);
+    cursor: pointer;
+    padding: 8px; /* Hace el botón más grande y visible */
+    border-radius: 50%;
+    font-size: 1.1em;
+    line-height: 1;
+    transition: background 0.3s;
+}
+
+body.dark-theme #theme-toggle {
+    background: var(--card-background);
+    color: var(--text-color);
+    border-color: var(--text-color);
+}
+
+/* Ajuste para los enlaces de navegación */
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+/* Footer */
+footer {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    text-align: center;
+    padding: 20px;
+}
+
+/* ============================= */
+/* 2. BARRA FLOTANTE DE REDES */
+/* ============================= */
+#social-bar {
+    position: fixed;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1000;
+}
+
+.social-link {
+    display: block;
+    width: 100px; 
+    padding: 10px 15px;
+    margin-bottom: 5px;
+    color: white;
+    text-decoration: none;
+    text-align: right;
+    font-weight: bold;
+    border-radius: 5px 0 0 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: width 0.3s ease;
+}
+
+.social-link:hover {
+    width: 120px; 
+}
+
+/* Color para Instagram (Mantenido el color de marca, pero adaptado al tema oscuro) */
+.instagram {
+    background-color: #E4405F; 
+}
+.facebook {
+    background-color: #E4405F;
+}
+.whatsapp {
+    background-color: #E4405F;
+}
+
+/* ============================= */
+/* 3. TEMA OSCURO (NEÓN INVERSO) */
+/* ============================= */
+body.dark-theme {
+    --primary-color: #FF10F0;     /* Fucsia Eléctrico */
+    --secondary-color: #00FFFF;   /* Cyan Eléctrico */
+    --accent-color: #FFDD00;      /* Amarillo Neón */
+    
+    --text-color: #F8F8FF;        /* Texto Claro */
+    --background-color: #1a1a1a;  /* Fondo Oscuro Intenso */
+    --card-background: #2b2b2b;   /* Fondo de Tarjeta Gris Oscuro */
+    --button-text: #F8F8FF;
+    
+    --shadow-light: 0 4px 10px rgba(255, 255, 255, 0.1);
+    
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+body.dark-theme header {
+    background-color: #333333; /* Color oscuro para el encabezado */
+    box-shadow: var(--shadow-light);
+}
+
+body.dark-theme nav a {
+    color: var(--text-color);
+}
+
+body.dark-theme footer {
+    background-color: #333333;
+}
+
+/* Botón de Tema */
+#theme-toggle {
+    background: var(--card-background);
+    border: 2px solid var(--text-color);
+    color: var(--text-color);
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 50%;
+    font-size: 1.2em;
+}
+
+/* ============================= */
+/* 4. SECCIONES PRINCIPALES */
+/* ============================= */
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* HERO (Se mantiene color blanco del texto, ya que el fondo es Fucsia) */
+#hero {
+    background-color: var(--primary-color);
+    padding: 100px 20px;
+    color: white; 
+}
+
+#hero h1 {
+    font-size: 3em;
+    margin-bottom: 0.5em;
+}
+
+#hero p {
+    font-size: 1.2em;
+}
+
+/* Títulos de Secciones */
+#menu h2, #combos h2, #contact h2, #history h2 {
+    font-size: 2.5em;
+    color: var(--primary-color);
+    margin-bottom: 40px;
+}
+
+.menu-category h3 {
+    font-size: 1.8em;
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+}
+.auth-page {
+    /* Altura para centrar el formulario verticalmente, restando el Header y Footer */
+    min-height: calc(100vh - 100px); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: var(--background-color); /* Fondo suave */
+}
+
+.auth-module {
+    width: 100%;
+    max-width: 450px; 
+    padding: 40px;
+    background-color: var(--card-background); /* Fondo de tarjeta (cambia con el tema) */
+    border-radius: 10px;
+    box-shadow: var(--shadow-light);
+    text-align: center;
+    transition: background-color 0.5s, box-shadow 0.5s;
+}
+
+.auth-module h2 {
+    color: var(--primary-color); /* Título en Fucsia Eléctrico */
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+/* ======================================= */
+/* 2. CAMPOS DE FORMULARIO */
+/* ======================================= */
+
+.form-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    color: var(--text-color);
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1em;
+    background-color: var(--card-background); /* Asegura que el input se adapte al tema */
+    color: var(--text-color);
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+    border-color: var(--primary-color); /* Fucsia al enfocar */
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 16, 240, 0.5); /* Sombra Fucsia */
+}
+
+/* ======================================= */
+/* 3. BOTONES (Fucsia y Amarillo) */
+/* ======================================= */
+
+.button-group {
+    display: flex;
+    flex-direction: column; /* Apilados en móvil */
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 12px 25px;
+    font-weight: 700;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Botón de Iniciar Sesión (Primario - Fucsia) */
+.btn-primary {
+    background-color: var(--primary-color); 
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #CC00CC; /* Fucsia más oscuro */
+    transform: translateY(-2px);
+}
+
+/* Botón de Registro (Secundario - Amarillo) */
+.btn-secondary {
+    background-color: var(--accent-color); /* Amarillo Neón */
+    color: var(--button-text);
+    border: 1px solid var(--text-color);
+}
+
+.btn-secondary:hover {
+    background-color: #E6C800; /* Amarillo más oscuro */
+    transform: translateY(-2px);
+}
+
+/* Responsive para Botones */
+@media (min-width: 600px) {
+    .button-group {
+        flex-direction: row; /* Lado a lado en escritorio */
+    }
+    .btn-primary, .btn-secondary {
+        flex: 1; 
+    }
+}
+
+/* ======================================= */
+/* 4. MENSAJES DE ESTADO (JS) - REFINADO */
+/* ======================================= */
+
+.message-area {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    border: 1px solid transparent;
+
+    width: 100%;
+    min-height: 40px; 
+    
+    /* CRÍTICO: El JS lo ocultará/mostrará con style.display = 'none'/'block' */
+    display: flex; /* Lo pre-definimos como flex */
+    align-items: center; 
+    justify-content: center;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    
+    /* Inicialmente lo ocultamos por completo (visibilidad en lugar de display: none) */
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+/* NUEVA REGLA CRÍTICA: La caja se hace visible cuando el JS le pone display: block; */
+/* Utilizamos una clase combinada con la clase de estado (ej: .message-area.message-error) */
+.message-area.message-success,
+.message-area.message-error,
+.message-area.message-info {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Asegúrate de que los colores de error y éxito tengan su display correcto (aunque con la regla de arriba no hace falta) */
+.message-success {
+    color: #155724; 
+    background-color: #d4edda; 
+    border-color: #c3e6cb;
+}
+
+.message-error {
+    /* (Añade o confirma el estilo message-error aquí) */
+    color: #721c24; 
+    background-color: #f8d7da; 
+    border-color: #f5c6cb;
+}
+    
+
+/* ======================================= */
+/* 5. ENLACES ADICIONALES */
+/* ======================================= */
+
+.forgot-password {
+    margin-top: 20px;
+    display: block;
+}
+
+.forgot-password a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+/* --- Modificaciones clave para login.css --- */
+
+/* 1. Estilos del contenedor y formularios (para centrar y manejar la superposición) */
+.account-container {
+position: relative; 
+max-width: 450px; 
+margin: 0 auto; 
+padding-bottom: 20px; /* Espacio extra en la parte inferior */
+}
+
+/* Base de todos los formularios: son posicionados absolutamente para que se superpongan */
+.account-form {
+ /* CRÍTICO: Cambiamos de 'absolute' a 'relative' para que el contenedor se expanda */
+position: relative; 
+width: 100%;
+left: 0;
+padding: 40px; 
+background-color: var(--card-background);
+border-radius: 0 0 10px 10px;
+box-shadow: var(--shadow-light);
+opacity: 1; 
+z-index: 5;
+transition: opacity 0.3s ease, transform 0.3s ease, max-height 0.5s ease;
+/* CRÍTICO: Define una altura máxima para el formulario visible */
+max-height: 1000px; 
+overflow: hidden;
+}
+
+.account-form.hidden {
+ opacity: 0;
+transform: translateY(-10px); 
+z-index: 1; 
+pointer-events: none;  
+max-height: 0; 
+padding-top: 0;
+padding-bottom: 0;
+margin-bottom: 0;
+}
+
+/* 2. Estilos del Switcher (Pestañas) */
+.form-switcher {
+    display: flex;
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.switch-btn {
+    /* ... (asegura que use el color Fucsia para el texto activo) ... */
+    border: none;
+    border-bottom: 3px solid transparent;
+}
+
+.switch-btn.active {
+    color: var(--primary-color); 
+    border-bottom: 3px solid var(--primary-color); 
+}
+/* Ajusta la altura del .auth-page o el .auth-module para el nuevo tamaño */
+.auth-page {
+    /* Ajustar min-height para acomodar el formulario más grande */
+    min-height: calc(100vh - 150px); 
+    align-items: flex-start; /* Coloca el contenido en la parte superior */
+    padding-top: 80px; 
+}
+
+/* Estilos de botones de recuperación (si quieres mantener la estética) */
+.back-to-login-link, .forgot-password-link {
+    display: block;
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: var(--primary-color);
+    text-align: center;
+}
+
+/* Asegúrate de que los botones tengan los colores de las variables */
+.submit-btn.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+.submit-btn.btn-secondary {
+    background-color: var(--accent-color);
+    color: var(--button-text);
+}
+/* SOLUCIÓN DE EMERGENCIA PARA EL TEXTO HUÉRFANO */
+.auth-page > *:not(section):not(form):not(h2):not(article):not(p) {
+    /* Oculta cualquier elemento que no sea una etiqueta de bloque conocida dentro de auth-page */
+    display: none !important;
+}
+
+/* Si el texto "text" está justo debajo de main o header */
+main.auth-page > p:first-child,
+main.auth-page > div:first-child,
+main.auth-page > span:first-child {
+    /* Oculta el primer elemento sin formato dentro del 'main' */
+    display: none !important;
+}

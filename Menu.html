@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="pageTitle">Speedy Cat Cafe</title>
+    <link rel="stylesheet" href="Mstyle.css"> 
+    <link rel="icon" href="./Images/LOGOCAFÉ.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="MScript.js" defer></script>
+</head>
+<body id="page-menu">
+    <header>
+        <nav class="main-nav"> 
+            <section class="logo">
+                <a href="index.html">
+                    <img src="Images/LOGOCAFÉ.png" alt="Speedy Cat Cafe Logo">
+                </a>
+            </section>
+            
+            <ul id="nav-desktop" class="nav-links">
+                <li><a href="index.html" data-key="navHome">Inicio</a></li>
+                <li><a href="Menu.html" data-key="navMenu" class="active">Menú</a></li>
+                <li><a href="Nosotros.html" data-key="navUs">Nosotros</a></li>
+                <li><a href="Perfil.html" data-key="navProfile">Mi Perfil</a></li>
+                <li><a href="Login.html" data-key="navLogin">Login</a></li>
+            </ul>
+
+            <section class="nav-actions">
+                <select id="language-selector" aria-label="Selector de idioma">
+                    <option value="es">ES</option>
+                    <option value="en">EN</option>
+                </select>
+                <button id="theme-toggle" aria-label="Cambiar Tema" class="theme-btn">
+                    <i class="fas fa-moon"></i> 
+                </button>
+            </section>
+        
+        </nav>
+    </header>
+
+    <main>
+        <section id="menu">
+            <h2 data-key="menuTitle">Food Menu</h2>
+            
+            <section id="menu-filters">
+                <button data-filter="all" class="filter-btn active" data-key="filterAll">Todo el Menú</button>
+                <button data-filter="empanadas" class="filter-btn" data-key="filterEmpanadas">Empanadas</button>
+                <button data-filter="arepas" class="filter-btn" data-key="filterArepas">Arepas</button>
+                <button data-filter="burgers" class="filter-btn" data-key="filterBurgers">Burgers</button>
+                <button data-filter="patacones" class="filter-btn" data-key="filterPatacones">Patacones</button>
+                <button data-filter="bebidas" class="filter-btn" data-key="filterDrinks">Bebidas</button>
+                <button data-filter="delicias" class="filter-btn" data-key="filterDelicias">Platos Fuertes / Postres</button>
+                <button data-filter="combos" class="filter-btn" data-key="filterCombos">Combos</button>
+            </section>
+
+            <section id="menu-container"> 
+                
+                <section class="menu-category" data-category="empanadas">
+                    <h3 data-key="titleEmpanadas">Empanadas Felinas</h3>
+                    <section class="menu-items"> 
+                        <section class="item-card">
+                            <img src="Images/EmpanadaCarne.jpg" alt="Papa y Carne" class="product-image">
+                            <h4>Papa y Carne</h4>
+                            <p>$2.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/EmpanadaPollo.jpg" alt="Papa y Pollo" class="product-image">
+                            <h4>Papa y Pollo</h4>
+                            <p>$2.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/Veggie.jpeg" alt="Vegetariana" class="product-image">
+                            <h4>Vegetariana</h4>
+                            <p>$2.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/Yuca.jpg" alt="Pastel de Yuca" class="product-image">
+                            <h4>Pastel de Yuca</h4>
+                            <p>$3.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/PastelPlatano.jpeg" alt="Pastel de Plátano" class="product-image">
+                            <h4>Pastel de Plátano</h4>
+                            <p>$3.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/Ranchera.jpg" alt="Ranchera" class="product-image">
+                            <h4>Ranchera</h4>
+                            <p>$2.800</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                    </section>
+                </section>
+                
+                <section class="menu-category" data-category="arepas">
+                    <h3 data-key="titleArepas">Arepas a la Carrera</h3>
+                    <section class="menu-items"> 
+                        <section class="item-card">
+                            <img src="Images/ArepaJamonyQueso.jpg" alt="Arepa Jamón y Queso" class="product-image">
+                            <h4>Arepa Jamón y Queso</h4>
+                            <p>$3.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/ArepaChorizo.jpg" alt="Arepa con Chorizo" class="product-image">
+                            <h4>Arepa con Chorizo</h4>
+                            <p>$4.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/ArepaConCarne.jpg" alt="Arepa con Carne" class="product-image">
+                            <h4>Arepa con Carne</h4>
+                            <p>$6.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/ArepaConPollo.jpg" alt="Arepa con Pollo" class="product-image">
+                            <h4>Arepa con Pollo</h4>
+                            <p>$6.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/ArepaCasa.jpg" alt="Arepa de la Casa" class="product-image">
+                            <h4>Arepa de la Casa</h4>
+                            <p>$7.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/ArepaTresQuesos.jpg" alt="Arepa Tres Quesos" class="product-image">
+                            <h4>Arepa Tres Quesos</h4>
+                            <p>$3.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                    </section>
+                </section>
+
+                <section class="menu-category" data-category="burgers">
+                    <h3 data-key="titleBurgers">Burgers al Volante</h3>
+                    <section class="menu-items"> 
+                        <section class="item-card">
+                            <img src="Images/FastCarneConQueso.jpg" alt="Cheese Fast" class="product-image">
+                            <h4>Cheese Fast: Carne con Queso</h4>
+                            <p>$11.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/BurguerTocineta.jpg" alt="Rocket BBQ" class="product-image">
+                            <h4>Rocket BBQ: Cerdo con Champiñon</h4>
+                            <p>$12.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/BurguerPollo.jpg" alt="Turbo Chiken" class="product-image">
+                            <h4>Turbo Chiken: Pollo con tocineta</h4>
+                            <p>$12.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/HamburguesaDobleCarneMixta.jpg" alt="Turbo Double" class="product-image">
+                            <h4>Turbo Double: Doble Carne, Mixta</h4>
+                            <p>$13.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                    </section>
+                </section>
+
+                <section class="menu-category" data-category="patacones">
+                    <h3 data-key="titlePatacones">Patacones en la Pista</h3>
+                    <section class="menu-items"> 
+                        <section class="item-card">
+                            <img src="Images/Patacónconcarne.jpg" alt="Kitty Beef" class="product-image">
+                            <h4>Kitty Beef: Patacón con carne</h4>
+                            <p>$6.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/PataconVegetariano.jpg" alt="Veggie Turbo" class="product-image">
+                            <h4>Veggie Turbo: Vegetariano</h4>
+                            <p>$7.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/PataconRelleno.jpg" alt="Chiken Fast" class="product-image">
+                            <h4>Chiken Fast: Patacón con Pollo</h4>
+                            <p>$6.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/PataconChampiñonychorizo.png" alt="Fast Lap" class="product-image">
+                            <h4>Fast Lap: Champiñon y chorizo</h4>
+                            <p>$8.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/PataconRelleno.jpg" alt="Red Flag" class="product-image">
+                            <h4>Red Flag: Relleno</h4>
+                            <p>$9.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                    </section>
+                </section>
+
+                <section class="menu-category" data-category="bebidas">
+                    <h3 data-key="titleDrinks">Bebidas a toda Marcha</h3>
+                    <section class="menu-items"> 
+                        <section class="item-card">
+                            <img src="Images/BebidaCoffee.jpg" alt="Coffee" class="product-image">
+                            <h4>Coffee</h4>
+                            <p>$1.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/BebidaIceHotTea.jpg" alt="Ice / Hot Tea" class="product-image">
+                            <h4>Ice / Hot Tea</h4>
+                            <p>$2.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/BebidaLulada.jpg" alt="Lulada" class="product-image">
+                            <h4>Lulada</h4>
+                            <p>$3.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/BebidaMangoCremoso.jpg" alt="Mango Cremoso" class="product-image">
+                            <h4>Mango Cremoso</h4>
+                            <p>$4.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                    </section>
+                </section>
+
+                <section class="menu-category" data-category="delicias">
+                    <h3 data-key="titleDelicias">Delicias Felinas</h3>
+                    <section class="menu-items"> 
+                        <section class="item-card">
+                            <img src="Images/CheessecakedeOreo.jpg" alt="Cheessecake de Oreo" class="product-image">
+                            <h4>Cheessecake de Oreo</h4>
+                            <p>$7.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/CarlotadeDurazno.jpg" alt="Carlota de Durazno" class="product-image">
+                            <h4>Carlota de Durazno</h4>
+                            <p>$7.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/FresasconCrema.jpg" alt="Fresas con Crema" class="product-image">
+                            <h4>Fresas con Crema</h4>
+                            <p>$8.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/MarquezadeLimón.jpg" alt="Marqueza de Limón" class="product-image">
+                            <h4>Marqueza de Limón</h4>
+                            <p>$6.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/PostredeMango.jpg" alt="Postre de Mango" class="product-image">
+                            <h4>Postre de Mango</h4>
+                            <p>$8.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/PostreTresLeches.jpg" alt="Postre Tres Leches" class="product-image">
+                            <h4>Postre Tres Leches</h4>
+                            <p>$8.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/SpaguettiStroganoff.jpg" alt="Spaguetti Stroganoff" class="product-image">
+                            <h4>Spaguetti Stroganoff</h4>
+                            <p>$28.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/PolloenSalsadeQuesoyTocineta.jpg" alt="Pollo en Salsa de Queso y Tocineta" class="product-image">
+                            <h4>Pollo en Salsa de Queso y Tocineta</h4>
+                            <p>$20.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/CerdoensalsadeMaracuyá.jpg" alt="Cerdo en salsa de Maracuyá" class="product-image">
+                            <h4>Cerdo en salsa de Maracuyá</h4>
+                            <p>$25.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/LasagnaAlfredo.jpg" alt="Lasagna Alfredo" class="product-image">
+                            <h4>Lasagna Alfredo</h4>
+                            <p>$15.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/CarneSalsaCrioolas.jpeg" alt="Carne en Salsa Criolla con Tocineta" class="product-image">
+                            <h4>Carne en Salsa Criolla con Tocineta</h4>
+                            <p>$20.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/ChuletadeCerdoenSalsadeNaranja.jpg" alt="Chuleta de Cerdo en Salsa de Naranja" class="product-image">
+                            <h4>Chuleta de Cerdo en Salsa de Naranja</h4>
+                            <p>$25.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/ArrozCremosoconCamarones.jpg" alt="Arroz Cremoso con Camarones" class="product-image">
+                            <h4>Arroz Cremoso con Camarones</h4>
+                            <p>$35.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/CevichedeCamarón.jpg" alt="Ceviche de Camarón" class="product-image">
+                            <h4>Ceviche de Camarón</h4>
+                            <p>$30.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                    </section>
+                </section>
+
+                <section class="menu-category" data-category="combos">
+                    <h3 data-key="titleCombos">Combos</h3>
+                    <section class="menu-items"> 
+                        <section class="item-card">
+                            <img src="Images/PasteleYucaBebida.jpg" alt="Pastel de Yuca + Bebida" class="product-image">
+                            <h4>Combo: Pastel de Yuca + Bebida</h4>
+                            <p>$6.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/PasteldePlátanoBebida.png" alt="Pastel de Plátano + Bebida" class="product-image">
+                            <h4>Combo: Pastel de Plátano + Bebida</h4>
+                            <p>$6.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/LasagnaAlfredobebida.jpg" alt="Lasagna Alfredo Combo" class="product-image">
+                            <h4>Combo: Lasagna Alfredo + Bebida</h4>
+                            <p>$18.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/HamburguesaPapasFritaBebida.jpg" alt="Hamburguesa +Papas Fritas + Bebida" class="product-image">
+                            <h4>Combo: Hamburguesa + Papas + Bebida</h4>
+                            <p>$20.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/ArepaRellenayBebida.jpg" alt="Arepa Rellena y Bebida" class="product-image">
+                            <h4>Combo: Arepa Rellena + Bebida</h4>
+                            <p>$11.500</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/PatacónBebida.jpg" alt="Patacón + Bebida" class="product-image">
+                            <h4>Combo: Patacón + Bebida</h4>
+                            <p>$13.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                        <section class="item-card">
+                            <img src="Images/EmpanadaBebida.jpg" alt="Empanada + Bebida" class="product-image">
+                            <h4>Combo: Empanada + Bebida</h4>
+                            <p>$5.000</p>
+                            <button class="add-to-cart-btn">Añadir al Carrito</button>
+                        </section>
+                    </section>
+                </section>
+            </section>
+        </section>
+
+        <section id="shopping-cart">
+            <h3>🛒 Carrito de Compras</h3>
+            <ul id="cart-items-list">
+            </ul>
+
+            <section id="cart-total-section">
+                <p>Total: <mark id="cart-total">$0</mark></p>
+                <button class="btn-checkout" id="open-checkout-modal" data-key="btnCheckout">Finalizar Pedido</button>
+            </section>
+        </section>     
+        
+        <section id="social-bar">
+            <a href="https://www.instagram.com/speddy.cat.24" target="_blank" class="social-link instagram">Instagram</a>
+            <a href="https://www.facebook.com/?locale=es_LA" target="_blank" class="social-link facebook">Facebook</a>
+            <a href="https://wa.me/+573234682588" target="_blank" class="social-link whatsapp">Whatsapp</a>
+        </section>
+    </main>
+    
+    <section id="order-form-modal" class="modal-hidden">
+        <form id="checkout-form" class="order-form">
+            <header class="form-header">
+                <h2 data-key="formTitle">Detalles del Pedido</h2>
+                <button type="button" class="btn-close-modal" aria-label="Cerrar Formulario">✖</button>
+            </header>
+            
+            <fieldset class="form-group">
+                <legend data-key="legendDelivery">Método de Entrega</legend>
+                <label><input type="radio" name="delivery-option" value="pickup" id="option-pickup" required> <span data-key="optionPickup">Recoger en Tienda</span></label>
+                <label><input type="radio" name="delivery-option" value="delivery" id="option-delivery"> <span data-key="optionDelivery">Domicilio</span></label>
+            </fieldset>
+
+            <fieldset class="form-group" id="delivery-address-fieldset">
+                <label for="address"><p data-key="labelAddress">Dirección de Entrega:</p>
+                    <input type="text" id="address" name="address" placeholder="Ej: Calle 2A 53D 30" required disabled>
+                </label>
+            </fieldset>
+
+            <fieldset class="form-group">
+                <label for="user-name"><p data-key="labelName">Nombre Completo:</p>
+                    <input type="text" id="user-name" name="user-name" placeholder="Tu Nombre" required>
+                </label>
+            </fieldset>
+
+            <fieldset class="form-group">
+                <label for="user-phone"><p data-key="labelPhone">Teléfono / WhatsApp:</p>
+                    <input type="tel" id="user-phone" name="user-phone" placeholder="3XX XXX XX XX" required>
+                </label>
+            </fieldset>
+
+            <fieldset class="form-group">
+                <label><input type="checkbox" id="frequent-client" name="frequent-client"> <span data-key="labelFrequent">Soy cliente frecuente</span></label>
+            </fieldset>
+
+            <fieldset class="form-group">
+                <legend data-key="legendPayment">Método de Pago</legend>
+                <label><input type="radio" name="payment-method" value="cash" required> <span data-key="paymentCash">Efectivo</span></label>
+                <label><input type="radio" name="payment-method" value="transfer"> <span data-key="paymentTransfer">Transferencia Bancaria</span></label>
+                <label><input type="radio" name="payment-method" value="digital-wallet"> <span data-key="paymentWallet">Billetera Digital (Nequi/Daviplata)</span></label>
+                <label><input type="radio" name="payment-method" value="bre-b"> <span data-key="paymentBreB">Bre-B</span></label>
+            </fieldset>
+
+            <section class="form-actions">
+                <button type="submit" class="btn-submit-order" data-key="btnSubmitOrder">Confirmar Pedido</button>
+            </section>
+        </form>
+    </section>
+
+    <footer>
+        <p>Domicilios: 3234682588</p>
+        <p>Medios de Pago: Efectivo, Nequi y Daviplata</p>
+        <p>Direccion: Calle 2A 53D 30 Barrio Galan</p>
+        <p data-key="footerText">&copy; 2025 Speedy Cat Cafe. Todos los derechos reservados.</p>
+         <p>Web diseñada por: Juan Bocanegra, Laura Molina y Carolina Hidalgo.</p>
+    </footer>
+
+</body>
+</html>

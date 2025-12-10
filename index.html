@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="pageTitle">Inicio | Speedy Cat Cafe</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./Images/LOGOCAFÉ.png" type="image/x-icon">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <script src="https://unpkg.com/@supabase/supabase-js@2"></script> 
+    <script src="Iscript.js" defer></script>
+</head>
+<body id="page-index">
+    
+    <header>
+        <nav class="main-nav"> 
+            
+            <section class="logo">
+                <a href="index.html">
+                    <img src="./Images/LOGOCAFÉ.png" alt="Speedy Cat Cafe Logo">
+                </a>
+            </section>
+            
+            <ul id="nav-desktop" class="nav-links">
+                <li><a href="index.html" data-key="navHome" class="active">Inicio</a></li>
+                <li><a href="Menu.html" data-key="navMenu">Menú</a></li>
+                <li><a href="Nosotros.html" data-key="navUs">Nosotros</a></li>
+                <li><a href="Perfil.html" data-key="navProfile">Mi Perfil</a></li>
+                <li><a href="Login.html" data-key="navLogin">Login</a></li>
+            </ul>
+
+            <section class="nav-actions">
+                <select id="language-selector" aria-label="Selector de idioma">
+                    <option value="es">ES</option>
+                    <option value="en">EN</option>
+                </select>
+                <button id="theme-toggle" aria-label="Cambiar Tema" class="theme-btn">
+                    <i class="fas fa-moon"></i> 
+                </button>
+            </section>
+            
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <h1 data-key="heroTitle">¡Speedy Up With Your Day Paws!</h1>
+            <p data-key="heroSubtitle">Café de especialidad y deliciosa comida.</p>
+            <a href="menu.html" class="cta-link btn-primary" data-key="heroCTA">Ver Menú Completo</a>
+        </section>
+
+        <section id="history" class="content-section history-section">
+            <h2 data-key="historyTitle">Nuestra Historia</h2>
+            <article> <p data-key="historyParagraph1">Speedy Cat Cafe nació de la pasión por la velocidad, el buen café de especialidad y el amor incondicional por los gatos. Queríamos crear un espacio donde la energía de la ciudad se encontrara con la calma felina.</p>
+                <p data-key="historyParagraph2">Desde nuestro primer día, nuestra misión ha sido doble: ofrecer un servicio "Speedy Up" con platos rápidos y deliciosos, y ser un puente para que los gatos rescatados encuentren un hogar amoroso a través de nuestro programa de adopción.</p>
+                <p data-key="historyParagraph3">Hoy somos más que un café; somos un pit stop de energía y un refugio para aquellos que necesitan una pausa rápida con un ronroneo. ¡Gracias por ser parte de nuestra historia!</p>
+            </article>
+        </section>
+
+          
+    </main>
+
+    <section id="social-bar" class="social-float-bar">
+        <a href="https://www.instagram.com/speddy.cat.24" target="_blank" class="social-link instagram" aria-label="Instagram">Instagram</a>
+        <a href="https://www.facebook.com/?locale=es_LA" target="_blank" class="social-link facebook" aria-label="Facebook">Facebook</a>
+        <a href="https://wa.me/+573234682588" target="_blank" class="social-link whatsapp" aria-label="WhatsApp">Whatsapp</a>
+    </section>
+
+   <footer>
+        <p>Domicilios: 3234682588</p>
+        <p>Medios de Pago: Efectivo, Nequi y Daviplata</p>
+        <p>Direccion: Calle 2A 53D 30 Barrio Galan</p>
+        <p data-key="footerTextFinal">&copy; 2025 Speedy Cat Cafe. Todos los derechos reservados.</p>
+        <p>Web diseñada por: Juan Bocanegra, Laura Molina y Carolina Hidalgo.</p>
+    </footer>>
+
+</body>
+</html>

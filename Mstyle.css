@@ -1,0 +1,665 @@
+:root {
+    /* ... (Variables existentes) ... */
+    --primary-color: #FF10F0;/* Fucsia Eléctrico (Principal: Gato/Energía) */
+    --secondary-color: #00FFFF;/* Cyan Eléctrico (Acento: Velocidad) */
+    --accent-color: #FFDD00;/* Amarillo Neón (Resaltado/Brillo) */
+    
+    --text-color: #1a1a1a;/* Texto Oscuro */
+    --background-color: #F8F8FF;/* Fondo Blanco Suave (Base Limpia) */
+    --card-background: #fff;
+    --button-text: #1a1a1a;
+    
+    --shadow-light: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+    /* Estilos generales de botones */
+    --btn-padding: 10px 15px;
+    --btn-border-radius: 5px;
+    --btn-transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    transition: background-color 0.5s, color 0.5s;
+    line-height: 1.6;
+
+    background-image: url('./Images/FONDO\ PAGE.jpg'); /* Reemplaza 'fondo_principal.png' con el nombre de tu archivo */
+    background-size: cover; /* Asegura que la imagen cubra toda la pantalla */
+    background-attachment: fixed;/* Mantiene el fondo fijo al hacer scroll */
+    background-repeat: no-repeat;/* Evita la repetición de la imagen */
+    
+    /* Si la imagen es muy clara/oscura, usa un color de fondo de fallback */
+    background-color: var(--background-color);
+}
+
+/* Base de Botones */
+button {
+    cursor: pointer;
+    border: none;
+    padding: var(--btn-padding);
+    border-radius: var(--btn-border-radius);
+    font-weight: bold;
+    transition: var(--btn-transition);
+}
+
+
+/* ======================================= */
+/* 2. TEMA OSCURO (NEÓN INVERSO) */
+/* ======================================= */
+body.dark-theme {
+    --text-color: #F8F8FF;
+    --background-color: #1a1a1a;
+    --card-background: #2b2b2b;
+    --button-text: #F8F8FF;
+    --shadow-light: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme header, 
+body.dark-theme footer {
+    background-color: #333333;
+    box-shadow: var(--shadow-light);
+}
+
+body.dark-theme nav a {
+    color: var(--text-color);
+}
+body.dark-theme nav a.active {
+    color: var(--primary-color);
+}
+body.dark-theme .filter-btn {
+    border-color: var(--secondary-color);
+}
+body.dark-theme .filter-btn:hover, body.dark-theme .filter-btn.active {
+    color: var(--text-color);
+}
+/* Estilo del modal en tema oscuro */
+body.dark-theme #order-form-modal {
+    background-color: rgba(0, 0, 0, 0.85); /* Fondo más oscuro para el modal */
+}
+body.dark-theme .order-form {
+    background-color: #333; /* Fondo del formulario más oscuro */
+    box-shadow: 0 0 20px var(--secondary-color); /* Sombra neón azul */
+    border: 1px solid var(--secondary-color);
+}
+body.dark-theme .order-form input[type="text"],
+body.dark-theme .order-form input[type="tel"] {
+    background-color: #444;
+    color: var(--text-color);
+    border: 1px solid var(--primary-color);
+}
+
+
+/* ======================================= */
+/* 3. ESTRUCTURA Y NAVEGACIÓN (HEADER/FOOTER) */
+/* ======================================= */
+/* ... (Estilos existentes) ... */
+header {
+    background-color: var(--accent-color); 
+    padding: 10px 20px; 
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.main-nav { /* Cambio de 'nav' a '.main-nav' para más especificidad */
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 70px;
+}
+
+.logo img {
+    height: 60px;
+    display: block;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin-left: auto;
+    gap: 20px;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover, nav a.active {
+    color: var(--primary-color); 
+}
+
+#language-selector {
+    padding: 8px;
+    border-radius: 5px;
+    border: 2px solid var(--secondary-color);
+    background-color: var(--card-background);
+    color: var(--text-color);
+}
+
+#theme-toggle {
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    font-size: 1.1em;
+    line-height: 1;
+    background: var(--card-background);
+    border: 2px solid var(--text-color);
+    color: var(--text-color);
+    transition: var(--btn-transition);
+}
+#theme-toggle:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.mobile-menu-btn {
+    display: none; /* Oculto en escritorio */
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    color: var(--text-color);
+    padding: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+footer p {
+    margin: 5px 0;
+}
+
+/* ======================================= */
+/* 4. LAYOUT PRINCIPAL DEL MENÚ (MAIN) */
+/* ======================================= */
+/* ... (Estilos existentes) ... */
+main {
+    max-width: 1300px;
+    margin: 20px auto;
+    padding: 0 20px;
+    
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+#menu {
+    flex-grow: 1;
+}
+
+#menu h2 {
+    font-size: 2.5em;
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.menu-category h3 {
+    font-size: 1.8em;
+    color: var(--secondary-color);
+    margin-top: 30px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 5px;
+    text-align: left;
+}
+
+
+/* ======================================= */
+/* 5. FILTROS Y TARJETAS (GRID) */
+/* ======================================= */
+/* ... (Estilos existentes) ... */
+#menu-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    background-color: var(--card-background); 
+    color: var(--text-color);
+    border: 2px solid var(--secondary-color);
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: all 0.3s;
+    margin: 0; 
+}
+
+.filter-btn:hover, .filter-btn.active {
+    background-color: var(--primary-color);
+    color: white; 
+    border-color: var(--primary-color);
+    box-shadow: 0 0 8px rgba(255, 16, 240, 0.5);
+}
+
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+.item-card {
+    background-color: var(--card-background);
+    border-radius: 10px;
+    box-shadow: var(--shadow-light);
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    border: 1px solid #eee;
+    position: relative;
+    z-index: 10;
+}
+
+.product-image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.item-card h4 {
+    margin: 5px 0;
+    font-size: 1.2em;
+    color: var(--primary-color);
+}
+
+.item-card p {
+    margin: 5px 0 15px;
+    font-weight: bold;
+}
+
+.add-to-cart-btn {
+    width: 100%;
+    background-color: var(--accent-color); 
+    color: var(--button-text);
+    font-size: 1em;
+}
+.add-to-cart-btn:hover {
+    background-color: #E0C700; /* Tono más oscuro de amarillo para hover */
+    box-shadow: 0 0 5px var(--accent-color);
+}
+
+/* ======================================= */
+/* 6. CARRITO DE COMPRAS (STICKY) */
+/* ======================================= */
+/* ... (Estilos existentes) ... */
+#shopping-cart {
+    width: 350px;
+    min-width: 300px;
+    background-color: var(--card-background);
+    border: 1px solid var(--primary-color); /* Borde claro */
+    padding: 20px;
+    box-shadow: var(--shadow-light); 
+    height: fit-content; 
+    
+    position: sticky;
+    top: 90px; /* Debajo del header */
+    z-index: 100;
+    
+    border-radius: 5px;
+}
+
+#shopping-cart h3 {
+    text-align: center;
+    color: var(--primary-color);
+    border-bottom: 2px dashed #ccc;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+#cart-items-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px dotted #ccc;
+    padding: 10px 0;
+    font-size: 0.95em;
+}
+
+.item-info {
+    flex-grow: 1;
+}
+
+.item-info p {
+    margin: 0;
+    font-size: 0.8em;
+}
+
+.item-quantity {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    min-width: 120px; /* Asegura espacio para los botones */
+}
+
+.btn-quantity, .btn-remove {
+    background-color: var(--secondary-color);
+    color: var(--button-text);
+    padding: 5px 8px;
+    border-radius: 3px;
+    font-size: 0.9em;
+    line-height: 1;
+}
+.btn-quantity:hover, .btn-remove:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-remove {
+    background-color: #FF6666;
+}
+
+#cart-total-section {
+    border-top: 2px solid var(--primary-color);
+    padding-top: 15px;
+    margin-top: 15px;
+    text-align: right;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+.btn-checkout {
+    width: 100%;
+    background-color: var(--primary-color);
+    color: white;
+    margin-top: 10px;
+}
+.btn-checkout:hover {
+    background-color: #E50E7E; /* Tono más oscuro de Fucsia */
+    box-shadow: 0 0 8px var(--primary-color);
+}
+
+/* ======================================= */
+/* 7. BARRA FLOTANTE DE REDES */
+/* ======================================= */
+/* ... (Estilos existentes) ... */
+#social-bar {
+    position: fixed;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1000;
+}
+
+.social-link {
+    display: block;
+    width: 100px; 
+    padding: 10px 15px;
+    margin-bottom: 5px;
+    color: white;
+    text-decoration: none;
+    text-align: right;
+    font-weight: bold;
+    border-radius: 5px 0 0 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: width 0.3s ease;
+    background-color: var(--primary-color); /* Usar color primario/neón */
+}
+
+.social-link:hover {
+    width: 120px; 
+    background-color: #E50E7E; /* Tono más oscuro de Fucsia */
+}
+.instagram {
+    background-color: #E4405F; 
+}
+.facebook {
+    background-color: #E4405F;
+}
+.whatsapp {
+    background-color: #E4405F;
+}
+
+/* ======================================= */
+/* 8. FORMULARIO DE PEDIDO (MODAL) */
+/* ======================================= */
+#order-form-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo oscuro transparente */
+    backdrop-filter: blur(3px);
+    z-index: 2000; /* Encima de todo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-y: auto; /* Para móviles */
+}
+
+.modal-hidden {
+    display: none !important;
+}
+
+.order-form {
+    background-color: var(--card-background);
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 450px;
+    width: 90%;
+    box-shadow: 0 0 20px var(--primary-color); /* Sombra neón */
+    position: relative;
+    border: 2px solid var(--primary-color);
+}
+
+.form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--secondary-color);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+.form-header h2 {
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.btn-close-modal {
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    color: var(--text-color);
+    line-height: 1;
+    padding: 5px;
+}
+.btn-close-modal:hover {
+    color: #FF6666;
+}
+
+.form-group {
+    border: 1px dashed #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.form-group legend {
+    font-weight: bold;
+    color: var(--secondary-color);
+    padding: 0 10px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.form-group input[type="text"],
+.form-group input[type="tel"] {
+    width: calc(100% - 22px);
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="tel"]:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 16, 240, 0.5);
+}
+
+.form-group input:disabled {
+    background-color: #eee;
+    cursor: not-allowed;
+    color: #888;
+}
+
+.form-group input[type="radio"],
+.form-group input[type="checkbox"] {
+    margin-right: 8px;
+    /* Ajuste para que se vea neón si es posible, sino solo se estiliza la etiqueta */
+    accent-color: var(--primary-color); 
+}
+
+.form-actions {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.btn-submit-order {
+    width: 100%;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 1.1em;
+    padding: 12px;
+}
+.btn-submit-order:hover {
+    background-color: #E50E7E; 
+    box-shadow: 0 0 10px var(--primary-color);
+}
+.form-group p {
+    margin: 0 0 5px 0; /* Espacio para labels de texto */
+}
+
+/* ======================================= */
+/* 9. RESPONSIVE (Móvil) */
+/* ======================================= */
+/* ... (Estilos responsive existentes) ... */
+@media (max-width: 900px) {
+    /* Ocultar navegación de escritorio y mostrar botón móvil */
+    #nav-desktop {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 70px; /* Altura del header */
+        left: 0;
+        background-color: var(--accent-color);
+        box-shadow: var(--shadow-light);
+        padding-bottom: 10px;
+    }
+    #nav-desktop.open {
+        display: flex;
+    }
+    #nav-desktop li {
+        width: 100%;
+        text-align: center;
+        padding: 5px 0;
+    }
+
+    .mobile-menu-btn {
+        display: block;
+    }
+
+    /* Ocultar acciones en móvil para simplificar, o moverlas */
+    .nav-actions {
+        display: none; 
+    }
+    
+    /* Layout de Columna para Main */
+    main {
+        flex-direction: column;
+        gap: 0;
+        padding: 0 10px;
+    }
+    
+    /* Carrito en la parte superior y estático */
+    #shopping-cart {
+        width: 100%;
+        min-width: unset;
+        position: static;
+        border-left: none;
+        border-top: 2px solid var(--primary-color);
+        margin: 20px 0;
+        box-shadow: none;
+    }
+
+    #menu-filters {
+        justify-content: flex-start;
+    }
+
+    /* Barra social oculta o movida */
+    #social-bar {
+        right: 10px;
+        top: auto;
+        bottom: 20px;
+        transform: none;
+    }
+    .social-link {
+        width: 40px; /* Icono más pequeño */
+        text-align: center;
+        padding: 8px;
+        border-radius: 50%;
+        overflow: hidden; /* Oculta el texto */
+        font-size: 0; /* Oculta el texto */
+        height: 40px;
+        margin-bottom: 10px;
+    }
+    .social-link:hover {
+        width: 40px; /* No expande en móvil */
+    }
+    /* Muestra los iconos de Font Awesome para móvil */
+    .social-link::before {
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900;
+        content: "\f16d"; /* Instagram */
+        font-size: 1.2rem;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    .facebook::before { content: "\f39e"; }
+    .whatsapp::before { content: "\f232"; }
+
+}

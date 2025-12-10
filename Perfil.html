@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="pageTitle">Perfil | Speedy Cat Cafe</title>
+
+    <link rel="stylesheet" href="PStyle.css"> 
+    <link rel="icon" href="Images/LOGOCAFÉ.png" type="image/x-icon">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="PScript.js" defer></script> 
+</head>
+<body>
+
+    <header>
+        <nav class="main-nav">
+            <section class="logo">
+                <a href="index.html">
+                    <img src="Images/LOGOCAFÉ.png" alt="Speedy Cat Cafe Logo">
+                </a>
+            </section>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" data-key="navHome">Inicio</a></li>
+                <li><a href="Menu.html" data-key="navMenu">Menú</a></li>
+                <li><a href="Nosotros.html" data-key="navUs">Nosotros</a></li>
+                <li class="active"><a href="Perfil.html" data-key="navProfile">Mi Perfil</a></li>
+                <li><a href="Login.html" data-key="navLogin">Acceder / Registro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-centered"> 
+        <section id="profile-content" class="profile-area"> 
+            <section id="user-profile" class="profile-card">
+                <h2 data-key="welcomeTitle">¡Bienvenido, <span id="username-display">Corredor Felino</span>!</h2>
+
+                <section class="user-data-section">
+                    <h3>Mis Datos</h3>
+                    <section class="data-item">
+                        <p><strong>Nombre:</strong> <span id="user-name">Cargando...</span></p>
+                    </section>
+                    <section class="data-item">
+                        <p><strong>Correo:</strong> <span id="user-email">Cargando...</span></p>
+                    </section>
+                    <section class="data-item">
+                        <p><strong>Dirección:</strong> <span id="user-address">No registrada</span></p>
+                    </section>
+                    <button id="edit-profile-btn" class="btn-secondary" data-key="editBtn">Editar Datos</button>
+                </section>
+                
+                <section class="points-summary">
+                    <h3>Mis Puntos Acumulados</h3>
+                    <p data-key="pointsRule">Por cada **$1.000 COP** de compra, ganas **10 puntos**.</p>
+                    <section class="points-display">
+                        <p data-key="currentPoints">Puntos Actuales: <span id="current-points">0</span></p>
+                    </section>
+                    <button id="simulate-purchase" class="btn-primary" data-key="simulateBtn">Simular Compra de $15.000</button>
+                </section>
+                
+                <section class="exclusive-products">
+                    <h3 data-key="exclusiveTitle">Premios para Redimir</h3>
+                    <ul id="rewards-list" class="rewards-grid">
+                        <p data-key="exclusiveMessage">Cargando premios...</p>
+                    </ul>
+                </section>
+
+                <button id="logout-btn" class="btn-secondary logout-btn" data-key="logoutBtn">Cerrar Sesión</button>
+            </section>
+        </section>
+
+        <section id="auth-modal" class="auth-required-modal hidden">
+            <article class="modal-content">
+                <h2 data-key="modalTitle">🐱 Acceso Restringido 🐾</h2>
+                <p data-key="modalMessage">Esta es una sección exclusiva para nuestros Corredores Felinos registrados.</p>
+                <p data-key="modalInstruction">Para ver tus puntos acumulados y premios, por favor **inicia sesión o regístrate**.</p>
+                <a href="Login.html" class="btn-primary" data-key="modalLoginCta">Ir a Iniciar Sesión</a>
+            </article>
+        </section>
+        
+    </main>
+
+    <footer>
+        <p>Domicilios: 3234682588</p>
+        <p>Medios de Pago: Efectivo, Nequi y Daviplata</p>
+        <p>Direccion: Calle 2A 53D 30 Barrio Galan</p>
+        <p data-key="footerText">&copy; 2025 Speedy Cat Cafe. Todos los derechos reservados.</p>
+        <p>Web diseñada por: Juan Bocanegra, Laura Molina y Carolina Hidalgo.</p>
+    </footer>
+
+</body>
+</html>

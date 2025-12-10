@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title data-key="pageTitle">Acceder | Speedy Cat Cafe</title>
+
+ <link rel="stylesheet" href="Lstyle.css"> 
+ <link rel="icon" href="./Images/LOGOCAFÉ.png" type="image/x-icon">
+ <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+ <script src="Login.js" defer></script> 
+</head>
+<body>
+<header>
+  <nav class="main-nav">
+  <section class="logo">
+<a href="index.html">
+<img src="./Images/LOGOCAFÉ.png" alt="Speedy Cat Cafe Logo">
+</a>
+ </section>
+ <ul class="nav-links">
+<li><a href="index.html" data-key="nav-home">Inicio</a></li>
+<li><a href="Menu.html" data-key="nav-menu">Menú</a></li>
+ <li><a href="Perfil.html" data-key="nav-profile">Perfil</a></li>
+<li><a href="Nosotros.html" data-key="nav-about">Nosotros</a></li>
+<li class="active"><a href="Login.html" data-key="nav-auth">Acceder / Registro</a></li> 
+ </ul>
+</nav>
+</header>
+<main class="auth-page">
+<section class="container account-container" id="formsContainer">
+
+<article class="form-switcher">
+ <button class="switch-btn active" data-form="login">Iniciar Sesión</button>
+ <button class="switch-btn" data-form="register">Registrarse</button>
+ </article>
+
+ <section id="auth-message" class="message-area" role="alert" aria-live="polite"></section>
+
+<form id="loginForm" class="account-form">
+ <article class="form-group">
+<label for="loginEmail">Correo electrónico</label>
+<input type="email" id="loginEmail" name="email" required>
+</article>
+<article class="form-group">
+ <label for="loginPassword">Contraseña</label>
+ <input type="password" id="loginPassword" name="password" required>
+ </article>
+ <button type="submit" class="submit-btn btn-primary">Ingresar</button>
+<a href="#" class="forgot-password-link" data-form="recover">¿Olvidaste tu contraseña?</a>
+</form>
+
+ <form id="registerForm" class="account-form hidden">
+ <article class="form-group">
+<label for="registerName">Nombre de Usuario</label>
+<input type="text" id="registerName" name="username" required>
+</article>
+ <article class="form-group">
+<label for="registerEmail">Correo electrónico</label>
+<input type="email" id="registerEmail" name="email" required>
+ </article>
+<article class="form-group">
+<label for="registerPassword">Contraseña</label>
+ <input type="password" id="registerPassword" name="password" required>
+ </article>
+ <article class="form-group">
+<label for="confirmPassword">Confirmar Contraseña</label>
+<input type="password" id="confirmPassword" name="confirmPassword" required>
+ </article>
+ <button type="submit" class="submit-btn btn-secondary">Crear cuenta</button>
+ <a href="#" class="back-to-login-link" data-form="login">Volver a Iniciar Sesión</a>
+</form>
+ 
+ <form id="recoverPasswordForm" class="account-form hidden">
+ <p>Ingresa el correo electrónico asociado a tu cuenta y te enviaremos un enlace para restablecer tu contraseña.</p>
+ <article class="form-group">
+<label for="recoverEmail">Correo electrónico</label>
+<input type="email" id="recoverEmail" name="email" required>
+</article>
+<button type="submit" class="submit-btn btn-primary">Enviar Enlace</button>
+ <a href="#" class="back-to-login-link" data-form="login">Volver a Iniciar Sesión</a>
+</form>
+
+ </section>
+</main>
+<footer>
+        <p>Domicilios: 3234682588</p>
+        <p>Medios de Pago: Efectivo, Nequi y Daviplata</p>
+        <p>Direccion: Calle 2A 53D 30 Barrio Galan</p>
+        <p data-key="footerText">&copy; 2025 Speedy Cat Cafe. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

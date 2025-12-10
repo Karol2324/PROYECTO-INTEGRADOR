@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="pageTitle">Restablecer Contraseña | Speedy Cat Cafe</title>
+
+    <link rel="stylesheet" href="Lstyle.css"> 
+    <link rel="icon" href="Images/LOGOCAFÉ.png" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="RCScript.js" defer></script> 
+</head>
+<body>
+    <header>
+        <nav class="main-nav">
+            <section class="logo">
+                <a href="index.html">
+                    <img src="Images/LOGOCAFÉ.png" alt="Speedy Cat Cafe Logo">
+                </a>
+            </section>
+            <ul class="nav-links">
+                <li><a href="index.html" data-key="nav-home">Inicio</a></li>
+                <li><a href="Menu.html" data-key="nav-menu">Menú</a></li>
+                <li><a href="Perfil.html" data-key="nav-profile">Perfil</a></li>
+                <li><a href="Nosotros.html" data-key="nav-about">Nosotros</a></li>
+                <li><a href="Login.html" data-key="nav-auth">Acceder / Registro</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <main class="auth-page">
+        <section class="container account-container">
+            
+            <h2 style="color: var(--primary-color);">Restablecer Contraseña</h2>
+            
+            <section id="auth-message" class="message-area" role="alert" aria-live="polite" style="display: none;"></section>
+
+            <form id="resetPasswordForm" class="account-form" style="border-radius: 10px;">
+                <p>Establece una nueva contraseña para tu cuenta. Asegúrate de que sea segura.</p>
+
+                <article class="form-group">
+                    <label for="newPassword">Nueva Contraseña</label>
+                    <input type="password" id="newPassword" name="newPassword" required minlength="6">
+                </article>
+                
+                <article class="form-group">
+                    <label for="confirmNewPassword">Confirmar Contraseña</label>
+                    <input type="password" id="confirmNewPassword" name="confirmNewPassword" required minlength="6">
+                </article>
+                
+                <button type="submit" class="submit-btn btn-primary">Actualizar Contraseña</button>
+                <a href="Login.html" class="back-to-login-link">Volver a Iniciar Sesión</a>
+            </form>
+
+        </section>
+    </main>
+    
+    <footer>
+        <p>Domicilios: 3234682588</p>
+        <p>Medios de Pago: Efectivo, Nequi y Daviplata</p>
+        <p>Direccion: Calle 2A 53D 30 Barrio Galan</p>
+        <p data-key="footerText">&copy; 2025 Speedy Cat Cafe. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
